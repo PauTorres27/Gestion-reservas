@@ -1,0 +1,30 @@
+body {
+    background-image: url("fondoProyecto.avif");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+}
+
+
+.overlay {
+    background-color: rgba(230, 236, 230, 0.1);
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    z-index: -1;
+}
+
+
+h1 {
+    text-align: center;
+    color: #c6ddf4;
+}
+
+#formReserva {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(79, 212, 58, 0.1);
+}

@@ -1,0 +1,59 @@
+body {
+
+    font-family: 'Luckiest Guy', cursive;
+    background-image: url('fondo-login.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    background: lightcoral;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10 px rgba(0,0,0,0.2);
+    width: 300px;
+}
+
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.login-container label {
+    display: block;
+    margin-top: 0.5rem;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.2rem;
+    margin-bottom: 1rem;
+}
+
+.login-container button {
+    width: 100;
+    padding: 0.7rem;
+    background: #2cacec;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 0 10px #2196f3, 0 0 20px #2196f3, 0 0 40px #2196f3;  
+}
+
+.login-container button:hover {
+    background: #1976d2;
+    box-shadow: 0 0 20px #00e5ff, 0 0 40px #00e5ff, 0 0 80px #00e5ff;
+    transform: scale(1.05);
+}
